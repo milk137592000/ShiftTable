@@ -1,5 +1,5 @@
 {
-  "name": "ShiftMaster 8-Day Cycle",
+  "name": "鈞鈞的輪班表",
   "description": "A smart shift roster calendar calculating the 8-day cycle (Morning, Afternoon, Night, Rest) based on a specific reference date.",
   "requestFramePermissions": []
 }
