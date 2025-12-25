@@ -14,4 +14,6 @@ export interface DayInfo {
   shift: ShiftDefinition;
   isCurrentMonth: boolean;
   isToday: boolean;
+  isDifferenceDuty?: boolean;
+  holiday?: string;
 }
